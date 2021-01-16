@@ -1,0 +1,5 @@
+1、确认版本，根据airtest官网介绍1.4.1支持xcode11.*版本，之前用的低版本有好多兼容问题，在这里我选在xcode11.4<===>airtest1.2.3。Xcode暂时官网还没有支持12的版本。
+这两样都可以在官网直接下载
+2、下载iOS-Tagnt网盘地址：链接: https://pan.baidu.com/s/1SfJcIgioiETDsYg-f7gjzA  密码: v4tr
+3、启动启动xcode打开iOS-Tagnt解压陌路下的WebDriverAgent.xcodeproj，链接手机执行test你会发现Testing WebDirverAgevtRunuuer 报错如下图：
+
